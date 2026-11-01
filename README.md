@@ -35,8 +35,6 @@ Developed from Teloa's security design and maintained by Teloa AI Security, this
 3. [Security Organizations May Ultimately Have Only Three Types of Roles](publications/en/03-security-organization.md) · [中文](publications/zh/03-security-organization.md)
 4. [The Next Generation of the Security Industry: From Delivering Outcomes to Delivering Value](publications/en/04-security-industry.md) · [中文](publications/zh/04-security-industry.md)
 5. [Where Does Red Teaming Go When Attackers Become Agent-Powered?](publications/en/05-red-teaming.md) · [中文](publications/zh/05-red-teaming.md)
-6. [AI Native Security: What Will the Security Framework Ultimately Look Like?](publications/en/06-ai-native-security.md) · [中文](publications/zh/06-ai-native-security.md)
-7. [From Agent to AI Organization: Why We Built Teloa](publications/en/07-teloa.md) · [中文](publications/zh/07-teloa.md)
 
 Most of my long-form writing is in Chinese.
 

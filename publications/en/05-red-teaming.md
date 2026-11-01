@@ -186,4 +186,4 @@ These are my thoughts on how red teaming is changing in the agent era. They repr
 
 ---
 
-[Previous](./04-security-industry.md) | [Next](./06-ai-native-security.md)
+[Previous](./04-security-industry.md)

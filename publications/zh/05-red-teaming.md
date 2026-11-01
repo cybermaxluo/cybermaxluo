@@ -186,4 +186,4 @@
 
 ---
 
-[Previous](./04-security-industry.md) | [Next](./06-ai-native-security.md)
+[Previous](./04-security-industry.md)
