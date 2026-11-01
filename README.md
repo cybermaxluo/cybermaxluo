@@ -84,6 +84,10 @@ Most of my long-form writing is in Chinese.
 
 ## Certifications
 
+| Datawhale FDE100 Pioneer |
+| :---: |
+| <a href="FDE100.png"><img src="FDE100.png" alt="Datawhale FDE100 Pioneer certificate - Forward Deployed Engineer 100 Pioneer" width="180" /></a> |
+
 | OSCE³ | OSED | OSWE | OSEP | OSCP |
 | :---: | :---: | :---: | :---: | :---: |
 | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/126806140" alt="OffSec OSCE³ certificate" width="128" /> | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/126806117" alt="OffSec OSED certificate" width="128" /> | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/98801514" alt="OffSec OSWE certificate" width="128" /> | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/72035409" alt="OffSec OSEP certificate" width="128" /> | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/69773039" alt="OffSec OSCP certificate" width="128" /> |
