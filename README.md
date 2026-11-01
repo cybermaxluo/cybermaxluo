@@ -84,17 +84,32 @@ Most of my long-form writing is in Chinese.
 
 ## Certifications
 
-| Datawhale FDE100 Pioneer |
-| :---: |
-| <a href="FDE100.png"><img src="FDE100.png" alt="Datawhale FDE100 Pioneer certificate - Forward Deployed Engineer 100 Pioneer" width="180" /></a> |
-
-| OSCE³ | OSED | OSWE | OSEP | OSCP |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/126806140" alt="OffSec OSCE³ certificate" width="128" /> | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/126806117" alt="OffSec OSED certificate" width="128" /> | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/98801514" alt="OffSec OSWE certificate" width="128" /> | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/72035409" alt="OffSec OSEP certificate" width="128" /> | <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/69773039" alt="OffSec OSCP certificate" width="128" /> |
-
-| HTB CYCLONE | HTB HAILSTORM |
-| :---: | :---: |
-| <img src="HTB-CYCLONE.png" alt="Hack The Box CYCLONE certificate" width="240" /> | <img src="HTB-HAILSTORM.png" alt="Hack The Box HAILSTORM certificate" width="240" /> |
+<table>
+  <tr>
+    <th align="center">FDE100 Pioneer</th>
+    <th align="center">OSCE³</th>
+    <th align="center">OSED</th>
+    <th align="center">OSWE</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="FDE100.png"><img src="FDE100.png" alt="Datawhale FDE100 Pioneer certificate" height="130" /></a></td>
+    <td align="center"><a href="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/126806140"><img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/126806140" alt="OffSec OSCE³ certificate" height="130" /></a></td>
+    <td align="center"><a href="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/126806117"><img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/126806117" alt="OffSec OSED certificate" height="130" /></a></td>
+    <td align="center"><a href="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/98801514"><img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/98801514" alt="OffSec OSWE certificate" height="130" /></a></td>
+  </tr>
+  <tr>
+    <th align="center">OSEP</th>
+    <th align="center">OSCP</th>
+    <th align="center">HTB CYCLONE</th>
+    <th align="center">HTB HAILSTORM</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/72035409"><img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/72035409" alt="OffSec OSEP certificate" height="130" /></a></td>
+    <td align="center"><a href="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/69773039"><img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/69773039" alt="OffSec OSCP certificate" height="130" /></a></td>
+    <td align="center"><a href="HTB-CYCLONE.png"><img src="HTB-CYCLONE.png" alt="Hack The Box CYCLONE certificate" height="130" /></a></td>
+    <td align="center"><a href="HTB-HAILSTORM.png"><img src="HTB-HAILSTORM.png" alt="Hack The Box HAILSTORM certificate" height="130" /></a></td>
+  </tr>
+</table>
 
 ## Contact
 
