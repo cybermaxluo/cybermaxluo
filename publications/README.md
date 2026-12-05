@@ -4,7 +4,7 @@
 
 Books, research, courses, and essays by Max Luo and collaborators, with documentation for related projects. This index connects the articles in this repository with publications maintained in independent repositories and reading sites.
 
-[Books and courses](#books-and-courses) · [Research series](#research-series) · [Security baseline](#security-baseline) · [Essays](#essays) · [Project documentation](#project-documentation) · [More writing](#more-writing)
+[Books and courses](#books-and-courses) · [Research series](#research-series) · [Security baseline](#security-baseline) · [Essays](#essays) · [Open-source projects and documentation](#open-source-projects-and-documentation) · [More writing](#more-writing)
 
 ## Books and courses
 
@@ -52,7 +52,15 @@ Five essays on AI Native Security, AI Agent engineering, and the security profes
 
 English editions include English-language figures. The translations preserve the source essays' arguments and references.
 
-## Project documentation
+## Open-source projects and documentation
+
+### Teloa — AI-Native Team Studio
+
+An AI workspace for building, managing, and running teams of AI employees, bringing responsibilities, knowledge, skills, tools, memory, and permissions together. **Teloa Community** is the self-hosted, Apache-2.0 open-source edition for individuals and developers.
+
+[Website](https://www.teloa.ai/en/) · [Documentation](https://docs.teloa.ai/en/) · [Source code](https://github.com/teloa-ai/teloa) · [English README](https://github.com/teloa-ai/teloa/blob/main/README.md) · [中文 README](https://github.com/teloa-ai/teloa/blob/main/README.zh-CN.md)
+
+### Other project documentation
 
 | Project | Documentation | Language |
 | --- | --- | --- |
